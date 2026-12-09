@@ -1,0 +1,17 @@
+{
+  "topic": "AI Agents explained (AI 2026 series, part 1 of 5)",
+  "badge": "AI 2026 • Part 1/5",
+  "caption": "🤖 AI Agent क्या है? 60 सेकंड में पूरा समझो!\n\nChatbot सिर्फ जवाब देता है… लेकिन AI Agent आपका काम खुद पूरा करता है 🔥\n✅ Goal › Plan › Tools › Check › Result\n✅ Browser, Email, Calendar जैसे tools use करता है\n⚠️ Payment या Email जैसे बड़े काम से पहले आपकी permission लेता है\n\nआप AI Agent से सबसे पहले कौन सा काम करवाओगे? Comment में बताओ 👇\n\n📌 Save करो | Part 2: AI Video Generation जल्द आ रहा है\n🔥 Follow करो @vikas.aiworld\n\n#AIAgents #AI2026 #ArtificialIntelligence #AITools #techinhindi #ChatGPT #AIExplained",
+  "scenes": [
+    {"style": "hook", "icon": "🤖", "text": "AI Agent क्या है? *60 सेकंड* में समझो", "voice": "ए आई एजेंट क्या है? साठ सेकंड में समझो।"},
+    {"icon": "💬", "text": "Chatbot: आप पूछो, वो *जवाब* दे\nबस बात करता है", "voice": "चैटबॉट में आप सवाल पूछते हो, और वो जवाब देता है। बस बात करता है।"},
+    {"icon": "⚡", "text": "AI Agent: आप *Goal* दो\nवो खुद plan करके काम पूरा करे", "voice": "लेकिन ए आई एजेंट को आप गोल देते हो, और वो खुद प्लान बनाकर काम पूरा करता है।"},
+    {"icon": "✈️", "text": "Example: \"Goa trip plan करो\"\nChatbot › सिर्फ एक list देगा", "voice": "जैसे, गोवा ट्रिप प्लान करो। चैटबॉट आपको सिर्फ एक लिस्ट दे देगा।"},
+    {"icon": "🔍", "text": "Agent › flights *search* करेगा\nPrices compare, hotel shortlist, plan ready", "voice": "पर एजेंट खुद फ्लाइट्स सर्च करेगा, प्राइस कंपेयर करेगा, होटल शॉर्टलिस्ट करेगा, और पूरा प्लान तैयार कर देगा।"},
+    {"icon": "🧠", "text": "Agent कैसे काम करता है?\nGoal › Plan › Tools › Check › Result", "voice": "ये काम कैसे होता है? गोल, फिर प्लान, फिर टूल्स, फिर चेक, और फिर रिज़ल्ट।"},
+    {"icon": "🛠️", "text": "*Tools* = Agent के हाथ-पैर\nBrowser, Email, Calendar, Code", "voice": "टूल्स एजेंट के हाथ पैर हैं। ब्राउज़र, ईमेल, कैलेंडर, और कोड।"},
+    {"icon": "🌍", "text": "आज के popular Agents\nChatGPT Agent • Claude • Gemini", "voice": "आज चैटजीपीटी एजेंट, क्लॉड, और जेमिनाई जैसे एजेंट्स ये काम कर रहे हैं।"},
+    {"icon": "⚠️", "text": "बड़े काम से पहले *Permission*\nPayment, Email, Booking", "voice": "और पेमेंट, ईमेल या बुकिंग जैसे बड़े काम से पहले, अच्छा एजेंट आपकी परमिशन लेता है।"},
+    {"style": "cta", "icon": "👉", "text": "Next: AI Video *Generation*\nFollow करो ताकि Part 2 miss ना हो", "voice": "अगले पार्ट में, ए आई वीडियो जनरेशन। फॉलो करो ताकि मिस ना हो।"}
+  ]
+}
