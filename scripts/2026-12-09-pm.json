@@ -1,0 +1,14 @@
+{
+  "topic": "ChatGPT 3-step prompt formula",
+  "caption": "❌ ज़्यादातर लोग ChatGPT से बस एक line में पूछते हैं… और फिर कहते हैं AI काम का नहीं!\n\n✅ ये 3-Step Formula use करो:\n1️⃣ Role दो – \"तुम एक HR Expert हो\"\n2️⃣ Details दो – job, experience, skills\n3️⃣ Format बताओ – \"1 page, bullet points\"\n\nआज ही try करो और Comment में बताओ result कैसा आया 👇\n\n📌 Save करो ताकि भूलो नहीं\n🔥 Follow करो @vikas.aiworld daily AI tips के लिए!\n\n#ChatGPT #PromptEngineering #AITools #AITips #techinhindi #AI2026",
+  "scenes": [
+    {"style": "hook", "text": "ज़्यादातर लोग ChatGPT गलत use करते हैं!", "voice": "ज़्यादातर लोग चैटजीपीटी गलत तरीके से इस्तेमाल करते हैं।"},
+    {"text": "बस एक line लिख देते हैं\n\"Resume बना दो\"", "voice": "बस एक लाइन लिख देते हैं। रिज़्यूमे बना दो।"},
+    {"text": "इसकी जगह use करो\n3-Step Formula", "voice": "इसकी जगह, ये तीन स्टेप फॉर्मूला इस्तेमाल करो।"},
+    {"text": "1. Role दो\n\"तुम एक HR Expert हो\"", "voice": "पहला। रोल दो। तुम एक एच आर एक्सपर्ट हो।"},
+    {"text": "2. Details दो\nJob, Experience, Skills", "voice": "दूसरा। पूरी डिटेल दो। जॉब, एक्सपीरियंस, और स्किल्स।"},
+    {"text": "3. Format बताओ\n\"1 page, bullet points\"", "voice": "तीसरा। फॉर्मेट बताओ। एक पेज, बुलेट पॉइंट्स में।"},
+    {"text": "Result?\nपहली बार में Professional जवाब", "voice": "नतीजा? पहली बार में ही प्रोफेशनल जवाब।"},
+    {"style": "cta", "text": "Save & Follow करो\nDaily AI Tips", "voice": "इसे सेव करो, और रोज़ ऐसी ए आई टिप्स के लिए फॉलो करो।"}
+  ]
+}
