@@ -4,7 +4,7 @@
 Usage:
   python3 make_reel.py SCRIPT.json OUT.mp4                     # silent preview (timing estimated)
   python3 make_reel.py SCRIPT.json OUT.mp4 --audio voice.mp3   # use your own voiceover
-  python3 make_reel.py SCRIPT.json OUT.mp4 --tts               # offline espeak Hindi voice
+  python3 make_reel.py SCRIPT.json OUT.mp4 --tts [VOICE]       # offline Kokoro Hindi voice (see README)
 
 Script JSON:
 {
@@ -95,12 +95,30 @@ def back_out(t):  # overshoot pop
 
 
 # ---------- audio ----------
-def tts_scenes(scenes, tmp):
+KOKORO_DIR = os.environ.get("KOKORO_DIR", os.path.expanduser("~/kokoro"))
+_kokoro = None
+
+
+def kokoro_say(text, out, voice="hm_omega", speed=1.08):
+    """Natural offline Hindi voice (Kokoro-82M, voices hm_omega/hm_psi male, hf_alpha/hf_beta female)."""
+    global _kokoro
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+    if _kokoro is None:
+        _kokoro = Kokoro(os.path.join(KOKORO_DIR, "kokoro-v1.0.int8.onnx"), os.path.join(KOKORO_DIR, "voices-v1.0.bin"))
+    samples, sr = _kokoro.create(text, voice=voice, speed=speed, lang="hi")
+    sf.write(out, samples, sr)
+
+
+def tts_scenes(scenes, tmp, voice="hm_omega"):
     durs, parts = [], []
     for i, s in enumerate(scenes):
         p = os.path.join(tmp, f"v{i}.wav")
-        subprocess.run(["espeak-ng", "-v", "hi", "-s", "168", "-p", "48", "-a", "180", "-w", p, s["voice"]],
-                       check=True)
+        if voice == "espeak":
+            subprocess.run(["espeak-ng", "-v", "hi", "-s", "168", "-p", "48", "-a", "180", "-w", p, s["voice"]],
+                           check=True)
+        else:
+            kokoro_say(s["voice"], p, voice)
         with wave.open(p) as w:
             durs.append(w.getnframes() / w.getframerate() + 0.25)
         parts.append(p)
@@ -281,14 +299,14 @@ def draw_chrome(img, script, t, total, scene_i, n):
 scene_frac = 0
 
 
-def render(script_path, out_path, audio=None, tts=False):
+def render(script_path, out_path, audio=None, tts=None):
     global scene_frac
     script = json.load(open(script_path, encoding="utf-8"))
     scenes = script["scenes"]
     with tempfile.TemporaryDirectory() as tmp:
         voice = None
         if tts:
-            durs, voice = tts_scenes(scenes, tmp)
+            durs, voice = tts_scenes(scenes, tmp, tts)
         else:
             durs = [estimate(s) for s in scenes]
             if audio:
@@ -326,6 +344,6 @@ if __name__ == "__main__":
     ap.add_argument("script")
     ap.add_argument("out")
     ap.add_argument("--audio")
-    ap.add_argument("--tts", action="store_true")
+    ap.add_argument("--tts", nargs="?", const="hm_omega", help="hm_omega (default), hm_psi, hf_alpha, hf_beta or espeak")
     a = ap.parse_args()
     render(a.script, a.out, a.audio, a.tts)
